@@ -53,9 +53,9 @@ nav.bar .mini::after{display:none}
 /* ---------- sections ---------- */
 section.block{padding:96px 0;border-top:1px solid var(--line)}
 section.block.cream{background:var(--cream);border-top:0}
-.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:54px;flex-wrap:wrap}
+.head{display:grid;grid-template-columns:1fr minmax(0,640px);gap:clamp(30px,6vw,90px);align-items:start;margin-bottom:64px}
 .head h2{font-family:var(--sans);font-weight:800;font-size:clamp(36px,5vw,64px);line-height:.95;margin:0;letter-spacing:-.02em}
-.head p{margin:0;max-width:420px;color:var(--mute);font-size:19px}
+.head > p{margin:0;font-size:21px;line-height:1.55;color:#3a3631}
 
 /* feature book */
 .feature{display:grid;grid-template-columns:minmax(220px,380px) 1fr;gap:clamp(32px,6vw,90px);align-items:center;margin-bottom:110px}
@@ -103,6 +103,8 @@ section.block.cream{background:var(--cream);border-top:0}
 .about h2{font-family:var(--sans);font-weight:800;font-size:clamp(36px,5vw,64px);line-height:.95;margin:0;letter-spacing:-.02em}
 .about p{margin:0 0 1.1em;font-size:21px}
 .about p:first-child{font-size:clamp(25px,2.6vw,30px);line-height:1.35}
+.about p.kicker.kicker{font-size:12px;line-height:1.6;margin:0 0 18px}
+.head > p,.about > div:last-child{padding-top:30px}
 
 /* register */
 .register{background:var(--ink);color:#f4efe5;text-align:center;padding:110px 0}
@@ -146,7 +148,9 @@ details.more .syn p:last-child{margin-bottom:0}
 @media (max-width:900px){
   .shelf .row{grid-template-columns:repeat(11,110px);overflow-x:auto;padding-bottom:18px;scroll-snap-type:x mandatory}
   .shelf a{scroll-snap-align:start}
-  .feature,.next,.about{grid-template-columns:1fr}
+  .feature,.next,.about,.head{grid-template-columns:1fr}
+  .head{gap:18px}
+  .head > p,.about > div:last-child{padding-top:0}
   .feature .cover,.next .cover{max-width:300px}
   .trilogy,.grid{grid-template-columns:1fr 1fr}
 }
@@ -162,6 +166,11 @@ details.more .syn p:last-child{margin-bottom:0}
   .trilogy,.grid{grid-template-columns:1fr}
   .trilogy .cover,.grid .cover{max-width:260px}
 }
+
+.vol,.card{display:flex;flex-direction:column}
+.vol h3,.card h3{text-wrap:balance}
+.vol details.more,.card details.more{margin-top:auto}
+.vol p:not(.num){margin-bottom:22px}.card p:not(.date){margin-bottom:22px}
 </style>
 </head>
 <body>

@@ -53,7 +53,8 @@ nav.bar .mini::after{display:none}
 /* ---------- sections ---------- */
 section.block{padding:96px 0;border-top:1px solid var(--line)}
 section.block.cream{background:var(--cream);border-top:0}
-.head{display:grid;grid-template-columns:1fr minmax(0,640px);gap:clamp(30px,6vw,90px);align-items:start;margin-bottom:64px}
+.head{display:grid;grid-template-columns:1fr;gap:20px;align-items:start;margin-bottom:56px}
+.head > p{max-width:640px}
 .head h2{font-family:var(--sans);font-weight:800;font-size:clamp(36px,5vw,64px);line-height:.95;margin:0;letter-spacing:-.02em}
 .head > p{margin:0;font-size:21px;line-height:1.55;color:#3a3631}
 
@@ -104,7 +105,8 @@ section.block.cream{background:var(--cream);border-top:0}
 .about p{margin:0 0 1.1em;font-size:21px}
 .about p:first-child{font-size:clamp(25px,2.6vw,30px);line-height:1.35}
 .about p.kicker.kicker{font-size:12px;line-height:1.6;margin:0 0 18px}
-.head > p,.about > div:last-child{padding-top:30px}
+.about > div:last-child{padding-top:30px}
+.head > p{padding-top:0}
 
 /* register */
 .register{background:var(--ink);color:#f4efe5;text-align:center;padding:110px 0}
